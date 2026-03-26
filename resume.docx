@@ -1,0 +1,124 @@
+   				                                               NAVEEN KUMAR MAJJARI
+                                                           [314-527-1993]  |  [naveenmk927@gmail.com]  |  [LinkedIn]                 
+                                                                        SENIOR .NET FULL-STACK DEVELOPER
+
+SUMMARY
+
+Full Stack .NET Developer with about 10 years of experience delivering enterprise web applications across multiple client engagements. Strong expertise in building backend services using .NET Core, ASP.NET Core Web API, ASP.NET MVC, and ASP.NET WebForms, including both microservices and layered architectures such as Clean/Onion Architecture. Experienced in developing and integrating RESTful APIs and SOAP services, working with JSON/XML payloads, and implementing secure access using OAuth2. Proficient in UI development using Blazor, React, Angular, TypeScript, HTML, CSS, JavaScript, Bootstrap, jQuery, and AJAX, integrating front-end flows with backend APIs. Strong database skills across SQL Server, PostgreSQL, Oracle, and MongoDB, with data access using Entity Framework/EF Core and ADO.NET. Familiar with messaging and asynchronous processing using Apache Kafka and RabbitMQ and experienced in API management using Azure API Gateway. Hands-on with quality and delivery practices using xUnit, Karma/Jasmine, and tools such as Postman, Swagger, and SOAP UI, plus CI/CD exposure through Azure DevOps and version control using Git, TFS and SVN.
+
+CORE SKILLS
+
+Architecture:	Microservices, Clean/Onion Architecture, MVC
+Backend:	.NET Core, ASP.NET Core Web API, ASP.NET MVC, ASP.NET WebForms, RESTful APIs, SOAP Web Services
+Frontend:	Blazor, Angular, React, TypeScript, HTML5, CSS3, JavaScript, Bootstrap, jQuery, AJAX
+Databases:	SQL Server, PostgreSQL, Oracle DB, MongoDB
+Data Access:	Entity Framework, Entity Framework Core, ADO.NET
+Messaging:	Apache Kafka, RabbitMQ
+Cloud:	        Microsoft Azure (Azure API Gateway), AWS
+CI/CD & Tools:	Azure DevOps, Git, TFS, SVN, Visual Studio, Visual Studio Code, SQL Server Management Studio, Postman, Swagger/OpenAPI, SOAP UI, JIRA
+Testing:	xUnit, Karma, Jasmine
+Security:	OAuth2
+Data Formats:	JSON, XML
+
+PROFESSIONAL EXPERIENCE
+
+Client: Centene Health — St. Louis, Missouri                                                                                               Jun 2024 – Present
+Role: Senior .NET Full Stack Developer                                                                                                                                     
+-   Contributed in an Agile/Scrum model by actively participating in sprint planning, daily stand-ups, backlog refinement, and retrospectives to track progress, remove blockers, and deliver committed user stories on schedule.
+-   Designed and implemented microservices using ASP.NET Core Web API, keeping responsibilities separated by service boundaries and applying clean coding practices to improve maintainability, scalability, and independent deployments.
+-   Developed and enhanced RESTful APIs by using correct HTTP verbs/status codes, applying request validations, implementing consistent exception handling, and ensuring stable JSON request/response contracts between client applications and backend services.
+-   Secured APIs using OAuth2 with JWT-based access tokens, validating token signature/expiry and enforcing role/claim-based authorization for sensitive endpoints.
+-   Implemented data access and business logic using Entity Framework Core building reliable CRUD workflows and tuning queries when necessary to support performance and correctness in critical modules.
+-   Developed responsive and reusable UI components using Blazor Server (Razor components), implementing form validations, reusable UI patterns, and integrating pages with backend services through REST APIs.
+-   Built interactive Blazor Server pages with component-based design and server-side state management, using dependency injection and asynchronous service calls to display and update data with minimal page reloads.
+-   Integrated Apache Kafka to enable asynchronous processing and event-driven communication between services, publishing and consuming events to support reliable background workflows without blocking real-time API requests.
+-   Worked extensively with SQL Server, including writing and debugging SQL queries, supporting stored procedures for key workflows, and assisting with troubleshooting data-related issues during development and release cycles.
+-   Deployed and integrated microservices behind Azure API Gateway to centralize routing, manage access to backend endpoints, and support consistent exposure of REST APIs across environments.
+-   Implemented API documentation and contract validation using Swagger and tested endpoints using Postman to perform functional validation and regression checks across builds and releases.
+-   Supported backend quality by writing and maintaining xUnit unit tests for core service and business logic to reduce regressions.
+-   Improved UI stability by validating Blazor Server components and workflows, supporting test coverage and regression checks across releases.
+-   Implemented end-to-end observability using Serilog and Azure Application Insights, adding correlation IDs and structured logs, capturing exception/dependency/performance telemetry, and correlating traces with logs to quickly pinpoint failing requests, impacted downstream services, and root causes across microservices.
+-   Supported production deployments and post-release verification using Azure DevOps pipelines, validating successful deployments and using Application Insights telemetry to confirm stability after releases and hotfixes.
+-   Managed version control using GitHub (branching, pull requests, mergers) to support collaborative development and stable releases.
+-   Supported CI/CD using GitHub Actions, configuring automated workflows for build and test runs on pull requests, and enabling consistent validations before merging and releases
+-   Created and maintained technical documentation such as API specs, deployment notes, and troubleshooting/runbooks to support onboarding and smoother handoffs.
+-   Used IDEs and development tools (Visual Studio, SSMS) for coding, debugging, performance troubleshooting, and database analysis.
+-   Mentored junior developers through pair programming, code reviews, and guidance on best practices to improve code quality and delivery speed.
+
+Client: Commerce Bank — Kansas City, Missouri                                                                                     Jan 2022 – May 2024
+Role: .NET Full Stack Developer
+-   Worked with the team in an Agile/Scrum process by participating in sprint planning, daily stand-ups, and sprint execution to complete assigned stories and deliver features on time.
+-   Built backend services using ASP.NET Core Web API and applied Onion Architecture to separate concerns across layers and keep the codebase modular, clean, and maintainable.
+-   Developed RESTful APIs with consistent request/response contracts using JSON, enabling smooth communication between the frontend and backend services.
+-   Secured endpoints using OAuth2, ensuring protected APIs were accessible only to authenticated users and authorized roles.
+-   Implemented data access using Entity Framework Core for CRUD operations and supported persistence needs using MongoDB for document-based storage where required.
+-   Used SQL Server for relational data management, including writing and optimizing complex queries, stored procedures, joins, and indexing strategies to support business functionality, improve performance, and resolve production data issues efficiently.
+-   Developed UI screens using Angular with TypeScript, HTML, CSS, JavaScript and Bootstrap, building validations and integrating screens with backend APIs for end-to-end workflows.
+-   Implemented Angular services and HTTP interceptors to manage API calls, handle global error responses, and centralize authentication headers for secure and consistent communication with backend services.
+-   Integrated RabbitMQ for background processing and asynchronous communication, adding retry/error handling and idempotent processing to safely reprocess messages, reduce failures, and improve overall system responsiveness.
+-   Managed routing and access control via Azure API Gateway, centralizing API routing and controlling access to backend services in a consistent way.
+-   Supported deployments through Azure DevOps CI/CD, performing release readiness checks, environment configuration validation, and post-deployment verification within Azure environments to ensure stable and successful production releases.
+-   Implemented Log4Net logging to capture errors, warnings, and key transaction events, and used the logs for incident triage and root-cause analysis to validate fixes during regression testing and release cycles.
+-   Utilized Git for version control, including branching strategies, pull requests, and merge resolution to enable smooth collaboration and reliable releases.
+-   Produced and updated technical documentation such as API specifications, deployment guides, and troubleshooting runbooks to support onboarding and efficient knowledge transfer.
+-   Used Visual Studio, VS Code, and SSMS for development and debugging, along with performance investigation and database-level analysis.
+-   Supported junior team members through mentoring, pair programming, and PR/code review feedback, encouraging best practices and improving overall delivery quality.
+
+Client: State of West Virginia — Charleston, West Virginia                                                                     Nov 2019 – Dec 2021                   
+Role: Software Developer
+-   Collaborated in an Agile team with developers and QA to deliver sprint tasks and meet project deadlines.
+-   Developed web application features using ASP.NET MVC, keeping controllers, views, and models well organized.
+-   Built and consumed RESTful services, integrating them into the application using JSON for data exchange.
+-   Created responsive UI pages using HTML, CSS, JavaScript, Bootstrap, and AJAX to improve user experience and reduce page reloads.
+-   Implemented server-side business logic and validations in MVC controllers and service layers to support application workflows.
+-   Developed and enhanced mortgage processing modules, including loan application intake, borrower data validation, and document tracking workflows.
+-   Built backend services to support loan origination and underwriting processes, ensuring accurate data validation and business rule enforcement.
+-   Implemented workflows for mortgage application lifecycle management, including submission, approval, and status tracking.
+-   Integrated REST APIs to exchange mortgage data with external systems such as credit verification and document management services.
+-   Worked with SQL Server to manage loan data, borrower profiles, payment schedules, and transaction records.
+-   Supported regulatory compliance by implementing validation rules aligned with mortgage and financial processing standards.
+-   Used Entity Framework for database operations and implemented CRUD functionality for core modules.
+-   Worked with SQL Server for relational storage and supported reporting/data retrieval needs.
+-   Improved performance by optimizing SQL Server queries and Entity Framework operations, including pagination/filtering and reducing expensive query patterns.
+-   Supported application deployment and maintenance in AWS Cloud environments, assisting with configuration, monitoring, and release validation to ensure reliable application performance.
+-   Added Log4Net logging to capture exceptions, warnings, and key workflow events, improving troubleshooting and production support.
+-   Wrote and maintained xUnit tests for business logic, and used Git and TFS for source control, task tracking, branching, pull requests, and merge conflict resolution to support team collaboration and stable releases.
+-   Used Git for version control with branching workflows, pull requests, and merge conflict resolution to support team collaboration and stable releases.
+-   Created and maintained technical documentation including API specifications, deployment notes, and troubleshooting/runbooks to improve onboarding and smoother handoffs.
+-   Worked with Visual Studio, VS Code, and SSMS for coding and debugging, along with performance troubleshooting and database analysis.
+
+Client: Target — Minneapolis, Minnesota                                                                                                  Apr 2018 – Oct 2019
+Role: Web Developer
+-   Delivered enhancements and production fixes in an Agile team for an enterprise ASP.NET MVC web application, coordinating with QA and stakeholders to meet sprint commitments.
+-   Developed MVC server-side modules to support core workflows and maintain consistent application behavior.
+-   Integrated SOAP web services, handling XML request/response payloads, validating service contracts, and resolving integration issues.
+-   Implemented data access using ADO.NET to ensure secure and reliable database operations.
+-   Worked with Oracle DB to support data flows, troubleshoot queries, and assist with performance-aware SQL improvements for key workflows.
+-   Built interactive UI screens using HTML, CSS, JavaScript, jQuery, and AJAX, leveraging partial updates to improve responsiveness and user experience.
+-   Supported application quality by performing functional verification of UI and service integrations and contributing xUnit tests where applicable to reduce regressions.
+-   Used Git and SVN for source control, following branching practices, managing code check-ins, resolving merge conflicts, and supporting stable team releases.
+-   Tracked user stories, tasks, and defects in JIRA, and used Visual Studio and VS Code for development, debugging, and production issue resolution.
+-   Assisted with performance investigations, defect analysis, and technical troubleshooting to support application stability and ongoing maintenance
+
+Client: Reliance communication — Mumbai, India                                                                               June 2016 – Feb 2018
+Role: Junior .NET Developer
+-   Supported delivery in a Waterfall model by implementing requirements, assisting with documentation, and completing development tasks aligned to project phases.
+-   Developed web application pages using ASP.NET WebForms, building server controls, validations, and page workflows.
+-   Integrated SOAP web services and handled XML payloads for service requests and responses.
+-   Implemented database connectivity using ADO.NET, including command execution, parameterized queries, and transaction handling.
+-   Worked with PostgreSQL for data storage and retrieval, supporting CRUD operations and ensuring reliable data updates.
+-   Enhanced UI functionality using HTML, CSS, JavaScript, jQuery, and AJAX to improve responsiveness and reduce full page reloads.
+-   Validated key modules using xUnit tests where applicable and performed functional checks during development cycles.
+-   Maintained source code using SVN, following team branching/merge practices and supporting release readiness.
+-   Used Git for source control using feature branches and pull requests, handling merges/conflicts to keep releases stable and team collaboration smooth.
+-   Used Visual Studio, VS Code, and SSMS to develop and debug applications, analyze SQL queries, and troubleshoot performance and database-related issues
+
+PERSONAL PROJECTS
+
+Phishing Website Detection using Machine Learning — University of Karunya
+-   Developed a Python-based ML pipeline to classify URLs as phishing or legitimate — collected 10,000 URLs (5,000 phishing via PhishTank, 5,000 legitimate via UNB dataset) and engineered 17 features across address bar, domain, and HTML/JavaScript categories.
+-   Performed exploratory data analysis (EDA) and preprocessing to clean and prepare the dataset, then trained and evaluated 6 classification models: Decision Tree, Random Forest, XGBoost, Multilayer Perceptrons, Autoencoder Neural Network, and SVM.
+-   XGBoost achieved the best performance with 86.8% training accuracy and 85.7% test accuracy — outperforming all other models including deep neural network approaches.
+
+EDUCATION
+Bachelor of Science in Computer Science -- Karunya University                                                                                            Apr 2016
