@@ -11,3 +11,10 @@ h1, h2, h3 {
 html {
   scroll-behavior: smooth;
 }
+#experience {
+  background: linear-gradient(to bottom, #e7ecf0, #f9fafc);
+}
+
+#contact {
+  background: linear-gradient(to bottom, #60d6b1, #5aadd7);
+}
