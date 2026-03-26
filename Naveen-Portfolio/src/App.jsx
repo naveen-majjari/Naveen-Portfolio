@@ -194,7 +194,6 @@ export default function Portfolio() {
 
       {/* EXPERIENCE */}
       <section id="experience" className="py-20 px-10">
-        background: linear-gradient(to bottom, #080c10, #0d1117);
         <h2 className="text-3xl font-bold mb-10">Experience</h2>
 
         <div className="space-y-6">
@@ -217,7 +216,6 @@ export default function Portfolio() {
 
       {/* CONTACT */}
       <section id="contact" className="py-20 px-10 text-center">
-        background: linear-gradient(to bottom, #0d1117, #060a0f);
   <h2 className="text-3xl font-bold mb-6">Contact</h2>
 
   {/* Email */}
