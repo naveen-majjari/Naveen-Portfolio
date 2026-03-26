@@ -9,10 +9,10 @@ export default function Portfolio() {
       <nav className="fixed top-0 w-full bg-white/90 backdrop-blur border-b px-10 py-4 flex justify-between z-50">
         <h1 className="font-bold text-lg">Naveen Kumar<span className="text-blue-600">.</span></h1>
         <div className="hidden md:flex gap-8 text-sm uppercase text-gray-600">
-          <a href="#skills">Skills</a>
-          <a href="#experience">Experience</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          <a href="#skills" className="text-blue-600">Skills</a>
+          <a href="#experience" className="text-blue-600">Experience</a>
+          <a href="#projects" className="text-blue-600">Projects</a>
+          <a href="#contact" className="text-blue-600">Contact</a>
         </div>
       </nav>
 
